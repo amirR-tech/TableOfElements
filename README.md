@@ -21,7 +21,7 @@ An interactive, Persian-language periodic table built as a standalone HTML file.
 - Uses embedded font data, so the page does not need a separate font file.
 
 ### Getting Started
-1. Download or copy `TableOfElements.html`.
+1. Download or copy `index.html`.
 2. Open the file in a modern web browser.
 3. No installation, build step, or server is required.
 
@@ -54,7 +54,7 @@ This project is licensed under the MIT License. See the `LICENSE` file for the f
 - دادهٔ فونت درون فایل قرار گرفته است و به فایل فونت جداگانه نیاز نیست.
 
 ### راه‌اندازی
-۱. فایل `TableOfElements.html` را دریافت کنید.  
+۱. فایل `index.html` را دریافت کنید.  
 ۲. فایل را با یک مرورگر وب به‌روز باز کنید.  
 ۳. نیازی به نصب، اجرای سرور یا فرایند ساخت (Build) نیست.
 
